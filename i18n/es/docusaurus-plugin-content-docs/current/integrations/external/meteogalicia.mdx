@@ -1,0 +1,58 @@
+---
+title: "Integración domótica MeteoGalicia, gratuita y de código abierto"
+sidebar_label: "MeteoGalicia"
+description: "Tiempo de Galicia de MeteoGalicia: estación más cercana, previsión municipal y niveles de aviso. Gratuita, de código abierto, se instala con un clic."
+image: "https://integration-store-storage.gladysassistant.com/covers/guim31--gladys-meteogalicia.png"
+keywords:
+  - "meteogalicia"
+  - "domótica meteogalicia"
+  - "gladys meteogalicia"
+  - "meteogalicia gladys assistant"
+  - "integración externa"
+  - "domótica de código abierto"
+custom_edit_url: null
+---
+
+{/* GENERATED FILE: built by `yarn load-external-integrations` from the
+integration store. Do not edit by hand, edit docs/es.md in
+https://github.com/guim31/gladys-meteogalicia instead. */}
+
+import ExternalIntegrationHeader from "@site/src/components/ExternalIntegrationHeader";
+
+<ExternalIntegrationHeader integration={{"name":"MeteoGalicia","description":"Tiempo de Galicia de MeteoGalicia: estación más cercana, previsión municipal y niveles de aviso.","owner":"guim31","owner_avatar_url":"https://avatars.githubusercontent.com/u/33096540?v=4","repo_url":"https://github.com/guim31/gladys-meteogalicia","cover_url":"https://integration-store-storage.gladysassistant.com/covers/guim31--gladys-meteogalicia.png","type":"device","version":"1.0.0","gladys_version":">=5.3.0","stars":0,"pushed_at":"2026-11-23T06:29:25Z"}} />
+
+El autor de esta integración todavía no ha publicado una página de documentación.
+
+## Parámetros de configuración
+
+Estos son los parámetros que MeteoGalicia te pide en su pantalla de configuración en Gladys.
+
+| Parámetro | Tipo | Obligatorio | Descripción |
+| --- | --- | --- | --- |
+| MeteoGalicia | `section` | No | Datos abiertos de MeteoGalicia, el servicio meteorológico de la Xunta de Galicia: sin cuenta ni clave. Por defecto, la integración usa la posición de su primera casa de Gladys: la estación automática más cercana, y la previsión y los niveles de aviso del municipio de esa estación. Sin relación con MeteoGalicia ni con la Xunta de Galicia. |
+| Casa | `select` | No | La casa cuya posición se usa. Vacío: la primera casa con posición. |
+| Latitud (opcional) | `string` | No | Para otro lugar que una casa. Tiene prioridad sobre la casa. |
+| Longitud (opcional) | `string` | No |  |
+| Estación meteorológica (opcional) | `string` | No | Identificador de una estación automática de MeteoGalicia. Vacío: la más cercana. La acción de abajo las lista. |
+| Municipio (opcional) | `string` | No | Código INE o nombre de un municipio gallego, para la previsión y los avisos. Vacío: el de la estación. |
+| Intervalo de actualización | `select` | No | Las estaciones publican cada 10 minutos. |
+| Idioma de los nombres de funciones | `select` | No | Se usa al crear los dispositivos y para los textos de los eventos de escena. |
+
+## Cómo instalar MeteoGalicia en Gladys
+
+1. En Gladys, abre **Integraciones**: MeteoGalicia aparece en el catálogo junto a las integraciones nativas, con una insignia de comunidad.
+2. Haz clic en **Instalar**. Gladys descarga la imagen Docker (`ghcr.io/guim31/gladys-meteogalicia:1.0.0`), la ejecuta en un entorno aislado del núcleo y genera la interfaz de la integración (dispositivos, descubrimiento y configuración).
+3. Abre la pantalla de **Configuración** de la integración, rellena los parámetros y guarda.
+4. También puedes instalarla directamente desde la URL de su repositorio: [https://github.com/guim31/gladys-meteogalicia](https://github.com/guim31/gladys-meteogalicia).
+
+MeteoGalicia requiere Gladys `>=5.3.0`. El catálogo de Gladys se actualiza cada hora, así que una nueva versión está disponible como máximo una hora después de publicarse.
+
+¿Todavía no usas Gladys? Es gratuito y de código abierto: [sigue la guía de instalación](/es/docs/) para empezar.
+
+## Sobre las integraciones externas
+
+MeteoGalicia es una **integración externa**: una integración comunitaria empaquetada como contenedor Docker y publicada en GitHub. Gladys la instala con un clic y la ejecuta en un entorno aislado del núcleo. La publica y mantiene [guim31](https://github.com/guim31), no el equipo principal de Gladys.
+
+- [Explorar todas las integraciones](/es/docs/integrations/), nativas y de la comunidad
+- [Crear y publicar tu propia integración externa](/es/docs/dev/external-integrations/)
+- [Código fuente en GitHub](https://github.com/guim31/gladys-meteogalicia) — [fuente de esta documentación](https://github.com/guim31/gladys-meteogalicia/blob/HEAD/docs/es.md)
